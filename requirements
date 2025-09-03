@@ -1,0 +1,19 @@
+asgiref==3.9.1
+Django==5.2.5
+djangorestframework==3.16.1
+djangorestframework_simplejwt==5.5.1
+PyJWT==2.10.1
+sqlparse==0.5.3
+tzdata==2025.2
+(.venv) PS C:\Users\user\PycharmProjects\Project> cd oquv_markaz
+(.venv) PS C:\Users\user\PycharmProjects\Project\oquv_markaz> .venv\Scripts\activate
+(.venv) PS C:\Users\user\PycharmProjects\Project\oquv_markaz> pip freeze
+asgiref==3.9.1
+Django==5.2.5
+djangorestframework==3.16.1
+djangorestframework_simplejwt==5.5.1
+pillow==11.3.0
+psycopg2-binary==2.9.10
+PyJWT==2.10.1
+sqlparse==0.5.3
+tzdata==2025.2
